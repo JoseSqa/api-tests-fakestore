@@ -1,0 +1,8 @@
+{
+  "title": "Test Product",
+  "price": 15.5,
+  "description": "created from external json",
+  "image": "https://i.pravatar.cc",
+  "category": "electronics"
+}
+
